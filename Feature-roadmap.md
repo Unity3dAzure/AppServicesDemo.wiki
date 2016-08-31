@@ -8,7 +8,7 @@ Azure App Services supported for Unity3d
     * [x] orderby
     * [ ] select
     * [ ] skip
-    * [ ] top
+    * [x] top
   * [x] [Insert record operation](https://msdn.microsoft.com/en-us/library/azure/jj677200.aspx)
   * [x] [Update record operation](https://msdn.microsoft.com/en-us/library/azure/jj677198.aspx)
   * [x] [Delete record operation](https://msdn.microsoft.com/en-us/library/azure/jj710107.aspx)
