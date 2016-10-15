@@ -14,8 +14,8 @@ Azure App Services supported for Unity3d
   * [x] [Delete record operation](https://msdn.microsoft.com/en-us/library/azure/jj710107.aspx)
   * [ ] Offline/Online sync support
   * [x] EasyAPI GET method
-  * [ ] EasyAPI POST method
-  * [ ] EasyAPI PUT method
-  * [ ] EasyAPI PATCH method
-  * [ ] EasyAPI DELETE method
+  * [x] EasyAPI POST method
+  * [x] EasyAPI PUT method
+  * [x] EasyAPI PATCH method
+  * [x] EasyAPI DELETE method
 * [ ] API Apps 
