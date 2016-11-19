@@ -18,4 +18,3 @@ Azure App Services supported for Unity3d
   * [x] EasyAPI PUT method
   * [x] EasyAPI PATCH method
   * [x] EasyAPI DELETE method
-* [ ] API Apps 
